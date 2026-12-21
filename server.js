@@ -138,13 +138,14 @@ function createApp(options = {}) {
         deviceId = crypto.randomBytes(8).toString('hex');
       }
 
-      const customPlist = store.buildMobileconfig();
+      const customPlist = await store.buildMobileconfig();
       const ip = getClientIp(req);
       const userAgent = String(req.headers['user-agent'] || '');
-      const profileName = store.getConfig().profile_name || 'Autotron_Locket_DNS';
+      const cfg = await store.getConfig();
+      const profileName = cfg.profile_name || 'Autotron_Locket_DNS';
 
       if (customPlist) {
-        store.recordDownload({ deviceId, ip, userAgent, profileType: 'autotron' });
+        await store.recordDownload({ deviceId, ip, userAgent, profileType: 'autotron' });
         res.setHeader('Set-Cookie', `locket_did=${deviceId}; Path=/; Max-Age=31536000; SameSite=Lax`);
         res.setHeader('Content-Type', 'application/x-apple-aspen-config; charset=utf-8');
         res.setHeader('Content-Disposition', `attachment; filename="${profileName}.mobileconfig"`);
@@ -155,7 +156,7 @@ function createApp(options = {}) {
       // Fallback to static Xwuan_DNS.mobileconfig if DOH_URL is not configured yet
       const fallbackPath = path.join(PUBLIC_DIR, 'Xwuan_DNS.mobileconfig');
       if (fs.existsSync(fallbackPath)) {
-        store.recordDownload({ deviceId, ip, userAgent, profileType: 'xwuan_fallback' });
+        await store.recordDownload({ deviceId, ip, userAgent, profileType: 'xwuan_fallback' });
         res.setHeader('Set-Cookie', `locket_did=${deviceId}; Path=/; Max-Age=31536000; SameSite=Lax`);
         res.setHeader('Content-Type', 'application/x-apple-aspen-config; charset=utf-8');
         res.setHeader('Content-Disposition', 'attachment; filename="Xwuan_DNS.mobileconfig"');
@@ -182,21 +183,22 @@ function createApp(options = {}) {
         return res.status(401).json({ success: false, error: 'Chưa xác thực quyền quản trị viên' });
       }
       if (req.method === 'GET') {
-        const stats = store.listDevices();
-        const cfg = store.getConfig();
+        const stats = await store.listDevices();
+        const cfg = await store.getConfig();
         return res.status(200).json({
           success: true,
           ...stats,
           config: {
             doh_url: cfg.doh_url,
             profile_name: cfg.profile_name,
-            has_root_ca: cfg.has_root_ca
+            has_root_ca: cfg.has_root_ca,
+            storage_mode: store.useMysql ? 'mysql' : 'file'
           }
         });
       }
       if (req.method === 'DELETE') {
         const clearAll = req.query.all === '1';
-        const ok = store.deleteDevice(req.query.id, clearAll);
+        const ok = await store.deleteDevice(req.query.id, clearAll);
         return res.status(ok ? 200 : 404).json({ success: ok });
       }
       return res.status(405).json({ success: false, error: 'Method not allowed' });
@@ -209,7 +211,7 @@ function createApp(options = {}) {
         return res.status(401).json({ success: false, error: 'Chưa xác thực quyền quản trị viên' });
       }
       if (req.method === 'GET') {
-        const cfg = store.getConfig();
+        const cfg = await store.getConfig();
         return res.status(200).json({
           success: true,
           config: {
@@ -221,7 +223,7 @@ function createApp(options = {}) {
       }
       if (req.method === 'POST' || req.method === 'PUT') {
         const body = await readBody(req);
-        const cfg = store.saveConfig({
+        const cfg = await store.saveConfig({
           doh_url: body.doh_url,
           profile_name: body.profile_name,
           root_ca_crt: body.root_ca_crt

@@ -1,0 +1,13 @@
+{
+  "name": "locket-admin-hub",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Locket Gold DNS Hub & Device Tracking Admin",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js tests/*/*.test.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.5"
+  }
+}
