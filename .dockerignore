@@ -1,0 +1,10 @@
+.git
+node_modules
+data
+tests
+proxy
+shadowrocket
+supabase
+scanner
+nextdns
+*.md

@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="vi" class="font-inter">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Xwuan_DNS — Nâng Cấp Locket Gold Miễn Phí • UpLocket Network</title>
+  <meta name="description" content="Nâng cấp Locket Gold hoàn toàn miễn phí: quay video dài 15s-30s, AI filters, photobooth, ảnh riêng tư. Kích hoạt trực tiếp qua hồ sơ DoH Xwuan_DNS Apple Signed.">
+  <link rel="stylesheet" href="css/3xox2xlqmgsmp.72604.css">
+  <link rel="stylesheet" href="css/202soeubg-ydc.72604.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    :root {
+      --phone-vw: min(90vw, 420px);
+      --phone-svh: 62svh;
+      --phone-inner: 76%;
+      --fade-a: 50%;
+      --fade-b: 65%;
+      --stack-top: 64px;
+      --bg: 255 251 241;
+      --fg: 26 18 0;
+      --lk-accent: 255 176 0;
+      --lk-accent-dark: 198 119 0;
+    }
+    body {
+      background-color: rgb(var(--bg));
+      color: rgb(var(--fg));
+      overflow-x: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Inter", sans-serif;
+    }
+
+    /* Floating keyframe animations for Desktop stickers */
+    @keyframes stickerFloatA {
+      0%, 100% { transform: translate(-50%, -50%) translateY(0px) rotate(var(--rot, 0deg)); }
+      50% { transform: translate(-50%, -50%) translateY(-10px) rotate(var(--rot, 0deg)); }
+    }
+    @keyframes stickerFloatB {
+      0%, 100% { transform: translate(-50%, -50%) translateY(0px) rotate(var(--rot, 0deg)); }
+      50% { transform: translate(-50%, -50%) translateY(12px) rotate(var(--rot, 0deg)); }
+    }
+    .anim-float-a {
+      animation: stickerFloatA 7s ease-in-out infinite;
+    }
+    .anim-float-b {
+      animation: stickerFloatB 8.5s ease-in-out infinite 0.7s;
+    }
+
+    /* Elegant QR card */
+    .qr-card-float {
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+    }
+    .qr-card-float:hover {
+      transform: scale(1.06) rotate(8deg) !important;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22) !important;
+    }
+
+    /* Sticky Mobile Bottom Bar */
+    .mobile-bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 999;
+      background: rgba(255, 251, 241, 0.95);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-top: 1px solid rgba(255, 176, 0, 0.3);
+      padding: 10px 16px;
+      padding-bottom: calc(10px + env(safe-area-inset-bottom));
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.08);
+    }
+    @media (min-width: 720px) {
+      .mobile-bottom-bar {
+        display: none !important;
+      }
+      #hero-phone-container {
+        height: min(78svh, 760px) !important;
+        width: calc(min(78svh, 760px) * 1400 / 1761) !important;
+      }
+      .hero-qr-wrap {
+        display: block !important;
+        position: absolute !important;
+        right: -36px !important;
+        top: 48% !important;
+        width: 175px !important;
+        transform: rotate(12deg) !important;
+        z-index: 35 !important;
+      }
+    }
+    @media (max-width: 719px) {
+      .hero-qr-wrap {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-svh antialiased">
+  <div class="landing-scope">
+    <div class="site-index min-h-screen">
+
+      <!-- ========================================== -->
+      <!-- HEADER NAVIGATION -->
+      <!-- ========================================== -->
+      <header class="sticky top-0 z-50 h-0">
+        <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[72px] desktop:h-[88px]">
+          <div class="absolute inset-0" style="backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:linear-gradient(to bottom, rgb(var(--bg) / 0.96) 0%, rgb(var(--bg) / 0.85) 60%, rgb(var(--bg) / 0) 100%)"></div>
+        </div>
+        <nav class="relative z-50 mx-auto flex w-full max-w-[1400px] items-center justify-between px-6 py-4 text-[rgb(var(--fg))] desktop:px-[120px]">
+          <div class="flex shrink-0 items-center gap-3">
+            <a aria-label="Xwuan_DNS Trang chủ" class="flex items-center gap-2.5 font-black text-xl tracking-tight" href="index.html">
+              <svg viewBox="0 0 32 32" fill="none" class="h-8 w-8" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="#FFB000"></rect>
+                <path d="M16 24.3438C16.1817 24.3438 16.4414 24.2227 16.6318 24.1103C21.5042 20.9975 24.5938 17.3747 24.5938 13.6912C24.5938 10.6304 22.4907 8.46875 19.7733 8.46875C18.0857 8.46875 16.7875 9.40257 16 10.8292C15.2298 9.41122 13.9143 8.46875 12.2267 8.46875C9.50925 8.46875 7.40625 10.6304 7.40625 13.6912C7.40625 17.3747 10.4958 20.9975 15.3769 24.1103C15.5586 24.2227 15.8183 24.3438 16 24.3438Z" fill="#1A1200"></path>
+              </svg>
+              <span>Xwuan_DNS</span>
+              <span class="rounded-md bg-[#1A1200] px-2 py-0.5 text-xs font-bold text-[#FFB000]">GOLD</span>
+            </a>
+          </div>
+
+          <div class="hidden items-center gap-7 tablet:flex">
+            <a href="#features" class="text-[16px] font-bold text-[rgb(var(--fg)/0.75)] hover:text-[rgb(var(--fg))]">Tính năng Gold</a>
+            <a href="#guide" class="text-[16px] font-bold text-[rgb(var(--fg)/0.75)] hover:text-[rgb(var(--fg))]">Hướng dẫn iOS</a>
+            <a href="#faq" class="text-[16px] font-bold text-[rgb(var(--fg)/0.75)] hover:text-[rgb(var(--fg))]">Giải đáp</a>
+            <a href="/Xwuan_DNS.mobileconfig" class="rounded-full bg-[#1A1200] px-5 py-2 text-[15px] font-bold text-[#FFB000] transition-opacity hover:opacity-90">Cài DNS ⚡</a>
+          </div>
+        </nav>
+      </header>
+
+      <!-- ========================================== -->
+      <!-- HERO SECTION -->
+      <!-- ========================================== -->
+      <section style="--logo-h:44px;--phone-svh:62svh;--phone-inner:76%;--fade-a:50%;--fade-b:65%;--stack-top:64px;--shell-h:calc(min(var(--phone-vw), var(--phone-svh)) * 1.2578571428571428);--overlap:calc(var(--shell-h) * 0.35 - 12px);--text-h:240px;--content-h:calc(var(--stack-top) + var(--shell-h) - var(--overlap) + var(--text-h));--hero-min:calc(var(--content-h) + 32px + 0.25 * max(0px, 88svh - var(--content-h)))" id="top" class="relative flex min-h-[var(--hero-min)] flex-col items-center justify-center px-6 tablet:min-h-[100svh]">
+        <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-[52svh] bg-gradient-to-b from-[rgb(var(--lk-accent)/0.28)] to-transparent"></div>
+        <h1 class="sr-only">Nâng cấp Locket Gold miễn phí với Xwuan_DNS UpLocket Network</h1>
+
+        <!-- DESKTOP FLOATING STICKERS & MEMORIES -->
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 z-10 tablet:z-0 hidden tablet:block">
+          <!-- Float 1: Laurel & Weather -->
+          <div class="absolute anim-float-a" style="left:24%;top:29%;">
+            <div style="width:13vmin" class="relative aspect-square overflow-hidden rounded-[16.875%] shadow-[0px_19px_19px_0px_rgba(0,0,0,0.03),0px_43px_26px_0px_rgba(0,0,0,0.02)]">
+              <img src="images/float-1.7df29.webp" alt="" draggable="false" class="h-full w-full max-w-none object-cover select-none">
+              <div class="absolute inset-x-0 bottom-0 flex items-end gap-[3%] bg-gradient-to-t from-[rgba(0,0,0,0.05)] to-transparent p-[6%]">
+                <img src="images/laurel.7df29.webp" alt="" draggable="false" class="aspect-square w-[16%] max-w-none rounded-full object-cover select-none">
+                <img src="images/weather-62f.7300a.webp" alt="" draggable="false" style="width:38.56%" class="h-auto max-w-none select-none">
+              </div>
+            </div>
+          </div>
+
+          <!-- Float 2: Preslee & Hiiiiii -->
+          <div class="absolute anim-float-b" style="left:94%;top:25%;">
+            <div style="width:14vmin" class="relative aspect-square overflow-hidden rounded-[16.875%] shadow-[0px_19px_19px_0px_rgba(0,0,0,0.03),0px_43px_26px_0px_rgba(0,0,0,0.02)]">
+              <img src="images/float-2.7df29.webp" alt="" draggable="false" class="h-full w-full max-w-none object-cover select-none">
+              <div class="absolute inset-x-0 bottom-0 flex items-end gap-[3%] bg-gradient-to-t from-[rgba(0,0,0,0.05)] to-transparent p-[6%]">
+                <img src="images/preslee.7df29.webp" alt="" draggable="false" class="aspect-square w-[16%] max-w-none rounded-full object-cover select-none">
+                <img src="images/hiiiiii.7300a.webp" alt="" draggable="false" style="width:34.24%" class="h-auto max-w-none select-none">
+              </div>
+            </div>
+          </div>
+
+          <!-- Float 3: Karima & Miss You -->
+          <div class="absolute anim-float-a" style="left:10%;top:75%;">
+            <div style="width:17vmin" class="relative aspect-square overflow-hidden rounded-[16.875%] shadow-[0px_19px_19px_0px_rgba(0,0,0,0.03),0px_43px_26px_0px_rgba(0,0,0,0.02)]">
+              <img src="images/float-3.7df29.webp" alt="" draggable="false" class="h-full w-full max-w-none object-cover select-none">
+              <div class="absolute inset-x-0 bottom-0 flex items-end gap-[3%] bg-gradient-to-t from-[rgba(0,0,0,0.05)] to-transparent p-[6%]">
+                <img src="images/karima.7df29.webp" alt="" draggable="false" class="aspect-square w-[16%] max-w-none rounded-full object-cover select-none">
+                <img src="images/miss-you.7300a.webp" alt="" draggable="false" style="width:41.52%" class="h-auto max-w-none select-none">
+              </div>
+            </div>
+          </div>
+
+          <!-- Float 4: Kyle (desktop only) -->
+          <div class="absolute anim-float-b hidden desktop:block" style="left:79%;top:63%;">
+            <div style="width:11vmin" class="relative aspect-square overflow-hidden rounded-[16.875%] shadow-[0px_19px_19px_0px_rgba(0,0,0,0.03),0px_43px_26px_0px_rgba(0,0,0,0.02)]">
+              <img src="images/float-4.7df29.webp" alt="" draggable="false" class="h-full w-full max-w-none object-cover select-none">
+              <div class="absolute inset-x-0 bottom-0 flex items-end gap-[3%] bg-gradient-to-t from-[rgba(0,0,0,0.05)] to-transparent p-[6%]">
+                <img src="images/kyle.7df29.webp" alt="" draggable="false" class="aspect-square w-[16%] max-w-none rounded-full object-cover select-none">
+              </div>
+            </div>
+          </div>
+
+          <!-- Stickers -->
+          <div class="absolute anim-float-a" style="left:13.5%;top:22%;--rot:-6deg;">
+            <div style="width:11.7vmin;">
+              <img src="images/hearts-duo.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.05))" class="h-auto w-full select-none">
+            </div>
+          </div>
+
+          <div class="absolute anim-float-b" style="left:11%;top:43%;--rot:-5deg;">
+            <div style="width:14.3vmin;">
+              <img src="images/bff.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.05))" class="h-auto w-full select-none">
+            </div>
+          </div>
+
+          <div class="absolute anim-float-a" style="left:28%;top:54%;--rot:0deg;">
+            <div style="width:9.1vmin;">
+              <img src="images/heart-3d.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.05))" class="h-auto w-full select-none">
+            </div>
+          </div>
+
+          <div class="absolute anim-float-b" style="left:23.5%;top:75%;--rot:4deg;">
+            <div style="width:10.4vmin;">
+              <img src="images/megaphone.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.05))" class="h-auto w-full select-none">
+            </div>
+          </div>
+
+          <div class="absolute anim-float-a" style="left:74.5%;top:19%;--rot:7deg;">
+            <div style="width:10.4vmin;">
+              <img src="images/i-heart-locket.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.05))" class="h-auto w-full select-none">
+            </div>
+          </div>
+
+          <div class="absolute anim-float-b hidden desktop:block" style="left:72.5%;top:35%;--rot:-6deg;">
+            <div style="width:10.4vmin;">
+              <img src="images/gold-pill.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.05))" class="h-auto w-full select-none">
+            </div>
+          </div>
+
+          <div class="absolute anim-float-a" style="left:83%;top:41%;--rot:14deg;">
+            <div style="width:11.7vmin;">
+              <img src="images/locket-tile.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.05))" class="h-auto w-full select-none">
+            </div>
+          </div>
+
+          <div class="absolute anim-float-b" style="left:95.5%;top:52%;--rot:0deg;">
+            <div style="width:10.4vmin;">
+              <img src="images/heart-flat.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.05))" class="h-auto w-full select-none">
+            </div>
+          </div>
+
+          <div class="absolute anim-float-a" style="left:90%;top:78%;--rot:-7deg;">
+            <div style="width:13vmin;">
+              <img src="images/locket-red.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.05))" class="h-auto w-full select-none">
+            </div>
+          </div>
+        </div>
+
+        <!-- MOBILE FLOATING STICKERS (ONLY 2, PERFECTLY FRAMING PHONE) -->
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 z-10 tablet:hidden">
+          <div class="absolute left-1/2 top-[var(--stack-top)] aspect-[1400/1761] w-[min(var(--phone-vw),var(--phone-svh))] -translate-x-1/2">
+            <!-- BFF sticker on left edge of phone -->
+            <div class="absolute anim-float-a" style="left:11%;top:50%;--rot:-6deg;transform:translate(-50%, -50%);">
+              <div style="width:calc(min(var(--phone-vw), var(--phone-svh)) * 0.17);">
+                <img src="images/bff.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.08))" class="h-auto w-full select-none">
+              </div>
+            </div>
+
+            <!-- Heart Flat sticker on right edge of phone -->
+            <div class="absolute anim-float-b" style="left:88%;top:38%;--rot:0deg;transform:translate(-50%, -50%);">
+              <div style="width:calc(min(var(--phone-vw), var(--phone-svh)) * 0.13);">
+                <img src="images/heart-flat.b7ab5.webp" alt="" draggable="false" style="filter:drop-shadow(0 6px 12px rgba(0,0,0,0.08))" class="h-auto w-full select-none">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MAIN PHONE MOCKUP AND HERO TEXT IN ONE UNIFIED FLEX COLUMN -->
+        <div class="pointer-events-none absolute inset-0 z-0 flex flex-col items-center justify-start pt-[var(--stack-top)] tablet:z-20 tablet:justify-center tablet:pt-0">
+          <!-- 1. Center Phone Mockup with Real Photo Widget & QR Card -->
+          <div class="pointer-events-auto tablet:-translate-x-[13%]">
+            <div class="relative w-[min(var(--phone-vw),var(--phone-svh))]" style="aspect-ratio: 1400/1761; max-height: 78svh; width: min(min(var(--phone-vw), 420px), calc(78svh * 1400 / 1761));" id="hero-phone-container">
+              <!-- Phone Shell (with gradient mask for bottom fade) -->
+              <div class="relative h-full w-full aspect-[1400/1761] tablet:[--fade-a:40%] tablet:[--fade-b:78%]" style="mask-image:linear-gradient(to bottom, black var(--fade-a), transparent var(--fade-b));-webkit-mask-image:linear-gradient(to bottom, black var(--fade-a), transparent var(--fade-b))">
+                <div class="absolute left-1/2 top-[6%] aspect-[393/852] w-[var(--phone-inner)] origin-top -translate-x-1/2 [container-type:inline-size] tablet:w-[68%] tablet:rotate-[-5deg]">
+                  <div class="relative h-full w-full overflow-hidden rounded-[14%_14%_14%_14%/6.5%_6.5%_6.5%_6.5%] shadow-[0_16px_50px_rgba(0,0,0,0.18)]">
+                    <img src="images/lock-wallpaper.b55bc.webp" alt="" draggable="false" class="absolute inset-0 h-full w-full select-none object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-b from-[rgba(255,255,255,0.55)] via-[rgba(255,255,255,0.28)] to-transparent"></div>
+                    <div class="pointer-events-none absolute inset-0 z-10 rounded-[inherit] shadow-[inset_0_0_0_1px_rgba(0,0,0,0.1)]"></div>
+                    
+                    <div class="relative flex h-full flex-col pt-[2%]">
+                      <!-- iOS Status Bar -->
+                      <img src="images/status-bar.b55bc.svg" alt="" draggable="false" class="h-auto w-full select-none">
+                      
+                      <!-- Home Screen Grid with authentic 2x2 Locket Widget -->
+                      <div class="mt-[4%] px-[6%]">
+                        <!-- Top Row: 2x2 Photo Widget on Left, 4 Icons on Right -->
+                        <div class="grid grid-cols-4 gap-[4.5%]">
+                          <!-- 2x2 Locket Photo Widget -->
+                          <div class="col-span-2 row-span-2 flex flex-col items-center">
+                            <div class="relative aspect-square w-full overflow-hidden rounded-[24%] shadow-[0_8px_24px_rgba(0,0,0,0.18)] ring-1 ring-black/5">
+                              <img src="images/float-1.7df29.webp" alt="Locket Photo" class="h-full w-full object-cover select-none">
+                              <!-- Good morning pill badge with Laurel avatar -->
+                              <div class="absolute bottom-[8%] left-[8%] flex items-center gap-1.5 rounded-full bg-[#FFB000] px-2 py-0.5 text-[11px] font-bold text-[#1A1200] shadow-sm">
+                                <img src="images/laurel.7df29.webp" alt="" class="h-3.5 w-3.5 rounded-full object-cover">
+                                <span class="h-1 w-1 rounded-full bg-[#1A1200]"></span>
+                                <span>Good morning</span>
+                              </div>
+                            </div>
+                            <span class="mt-1 text-[11px] font-bold text-[#1A1200]/70">Locket</span>
+                          </div>
+
+                          <!-- Top Right Icons -->
+                          <div>
+                            <img src="images/icon-9.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none">
+                            <div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div>
+                          </div>
+                          <div>
+                            <img src="images/icon-1.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none">
+                            <div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div>
+                          </div>
+                          <div>
+                            <img src="images/icon-2.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none">
+                            <div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div>
+                          </div>
+                          <div>
+                            <img src="images/icon-8.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none">
+                            <div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div>
+                          </div>
+                        </div>
+
+                        <!-- Bottom Rows: 4 columns of standard iOS icons -->
+                        <div class="mt-[5%] grid grid-cols-4 gap-[4.5%]">
+                          <div><img src="images/icon-4.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none opacity-50"><div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div></div>
+                          <div><img src="images/icon-5.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none opacity-50"><div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div></div>
+                          <div><img src="images/icon-6.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none opacity-50"><div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div></div>
+                          <div><img src="images/icon-7.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none opacity-50"><div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div></div>
+                          <div><img src="images/icon-3.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none opacity-50"><div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div></div>
+                          <div><img src="images/icon-10.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none opacity-50"><div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div></div>
+                          <div><img src="images/icon-11.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none opacity-50"><div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div></div>
+                          <div><img src="images/icon-12.a498c.png" alt="" draggable="false" class="mx-auto aspect-square w-[85%] select-none opacity-50"><div class="mx-auto mt-1.5 h-1 w-2/5 rounded-full bg-[rgba(255,255,255,0.5)]"></div></div>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Desktop QR Code tilted card (Authentic Pure White matching uplocket.io.vn) -->
+              <div class="pointer-events-auto hero-qr-wrap">
+                <a href="/Xwuan_DNS.mobileconfig" aria-label="Quét mã QR cài đặt Xwuan_DNS" class="qr-card-float block select-none" style="background: #ffffff !important; border-radius: 28px; padding: 14px; box-shadow: 0 16px 50px rgba(0, 0, 0, 0.18);">
+                  <img src="images/qr-hero.b55bc.svg" alt="Quét mã QR để cài đặt" class="block h-auto w-full select-none" style="filter: none !important; display: block;">
+                </a>
+                <!-- Tooltip bubble -->
+                <div class="pointer-events-none absolute left-full top-1/2 ml-3.5 w-max -translate-y-1/2">
+                  <div class="relative flex items-center gap-2.5 px-4 py-2.5 shadow-[0_12px_36px_rgba(0,0,0,0.12)]" style="background: #ffffff !important; border-radius: 18px;">
+                    <span class="absolute left-[-5px] top-1/2 h-2.5 w-2.5 -translate-y-1/2 rotate-45" style="background: #ffffff !important;"></span>
+                    <img src="images/qr-hover.b55bc.webp" alt="" class="h-8 w-8 select-none">
+                    <p class="text-[13px] font-bold leading-tight text-[#3a3121]" style="margin: 0;">Quét bằng iPhone<br><span class="font-normal text-[11px] text-[#7d705c]">Cài trực tiếp qua Safari</span></p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- 2. Text & CTA Area cleanly placed after phone -->
+          <div class="pointer-events-auto relative mt-[calc(var(--overlap)*-1)] z-30 flex flex-col items-center gap-3 tablet:mt-[-13svh] tablet:gap-[15px]">
+            <!-- Locket Logo & Name -->
+            <div class="flex items-center gap-3">
+              <svg viewBox="0 0 32 32" class="h-9 w-9 tablet:h-12 tablet:w-12 select-none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="#FFB000"></rect>
+                <path d="M16 24.3438C16.1817 24.3438 16.4414 24.2227 16.6318 24.1103C21.5042 20.9975 24.5938 17.3747 24.5938 13.6912C24.5938 10.6304 22.4907 8.46875 19.7733 8.46875C18.0857 8.46875 16.7875 9.40257 16 10.8292C15.2298 9.41122 13.9143 8.46875 12.2267 8.46875C9.50925 8.46875 7.40625 10.6304 7.40625 13.6912C7.40625 17.3747 10.4958 20.9975 15.3769 24.1103C15.5586 24.2227 15.8183 24.3438 16 24.3438Z" fill="#1A1200"></path>
+              </svg>
+              <span class="text-3xl font-black tracking-tight text-[#1A1200] tablet:text-4xl">Locket</span>
+            </div>
+
+            <!-- Caption -->
+            <p class="hero-caption px-6 text-center text-[19px] font-bold leading-snug tablet:px-0 tablet:text-[23px] tablet:leading-none desktop:text-[26px]">
+              Nâng cấp Locket Gold, <br class="tablet:hidden">dùng ngay trên điện thoại
+            </p>
+
+            <!-- Mobile Button -->
+            <a href="/Xwuan_DNS.mobileconfig" class="pointer-events-auto mt-2 flex items-center gap-2 rounded-full bg-[#FFB000] px-7 py-3 text-[19px] font-bold text-[#1A1200] shadow-md transition-transform active:scale-95 tablet:hidden">
+              Cài DNS 💛 Locket
+            </a>
+
+            <!-- Scroll down indicator -->
+            <a href="#features" aria-label="Cuộn xuống tính năng Gold" class="mt-1 p-2 text-[rgba(0,0,0,0.38)] hover:text-[rgba(0,0,0,0.6)] animate-bounce pointer-events-auto">
+              <svg viewBox="0 0 46 16" class="h-auto w-8" fill="currentColor" aria-hidden="true">
+                <path d="M2.24609 7.22656C0.927734 6.64062 0 5.46875 0 4.00391C0 1.58691 1.78223 0 3.80859 0C4.98047 0 6.4209 0.65918 7.61719 1.2207L22.6562 7.6416L37.7197 1.2207C38.916 0.65918 40.3809 0 41.5039 0C43.5547 0 45.3369 1.58691 45.3369 4.00391C45.3369 5.46875 44.4092 6.64062 43.0908 7.22656L26.9043 14.1846C25.3418 14.8926 24.1455 15.4053 22.6562 15.4053C21.1914 15.4053 19.9951 14.8926 18.4082 14.1846L2.24609 7.22656Z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- GOLD PRIVILEGES / FEATURES SECTION (100% FREE) -->
+      <!-- ========================================== -->
+      <section id="features">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="kicker">Đặc quyền Gold</p>
+            <h2>Kích hoạt trọn vẹn • Miễn phí 100%</h2>
+          </div>
+          <div class="plans">
+            <!-- Card 1: 7 Đặc Quyền VIP -->
+            <div class="plan">
+              <span class="badge"><span class="bl">Đặc Quyền VIP</span><span class="bs">Đặc Quyền VIP</span></span>
+              <div class="ptop">
+                <img class="pico" src="images/flat_yellow.5e46e.webp" alt="" width="46" height="46">
+                <div>
+                  <div class="pname">Locket Gold VIP</div>
+                  <div class="pdesc">Trọn bộ tính năng cao cấp</div>
+                </div>
+              </div>
+              <div class="price"><span class="is-free">Miễn Phí</span></div>
+              <div class="was"><s>399.000₫</s><span class="save">100% Free</span><span class="unit">Không tốn 1 xu</span></div>
+              <ul>
+                <li>Quay video dài 30 giây (gấp đôi mặc định)</li>
+                <li>Tải ảnh &amp; video trực tiếp từ thư viện ảnh</li>
+                <li>Bộ lọc màu nghệ thuật AI filters &amp; PhotoBooth</li>
+                <li>Xem danh sách ai đã xem ảnh của bạn</li>
+                <li>Kết bạn không giới hạn số lượng</li>
+                <li>Viết caption dài hơn, không bị cắt ngắn</li>
+                <li>Trải nghiệm mượt mà, không quảng cáo</li>
+              </ul>
+              <a href="/Xwuan_DNS.mobileconfig" class="btn btn-cream btn-block">📲 Cài Đặt Xwuan_DNS Ngay</a>
+            </div>
+
+            <!-- Card 2: Xwuan_DNS Profile (Hot Featured Card) -->
+            <div class="plan hot">
+              <span class="shine" aria-hidden="true"></span>
+              <span class="badge"><span class="bl">Hồ Sơ Gốc</span><span class="bs">Hồ Sơ Gốc</span></span>
+              <div class="ptop">
+                <img class="pico" src="images/gold_on_black.5e46e.webp" alt="" width="46" height="46">
+                <div>
+                  <div class="pname">Xwuan_DNS DoH</div>
+                  <div class="pdesc">Ký số Apple Verified</div>
+                </div>
+              </div>
+              <div class="price"><span class="is-free">0₫ Trọn Đời</span></div>
+              <div class="was"><s>Dùng mãi mãi</s><span class="save">Apple Signed</span><span class="unit">Tích xanh xác thực</span></div>
+              <ul>
+                <li>Hồ sơ DoH chuyên biệt kích hoạt Locket Gold</li>
+                <li>Đã ký số Apple Verified — tích xanh an toàn</li>
+                <li>Cài đặt trực tiếp 1-Click qua Safari</li>
+                <li>Không phụ thuộc NextDNS hay tạo tài khoản</li>
+                <li>Không hao pin, không làm chậm kết nối mạng</li>
+                <li>Hoạt động ổn định trên cả WiFi &amp; 4G/5G</li>
+                <li>Tự động kích hoạt lại khi đổi mạng</li>
+              </ul>
+              <a href="/Xwuan_DNS.mobileconfig" class="btn btn-primary btn-block">⚡ Cài Đặt Xwuan_DNS 1-Click</a>
+            </div>
+
+            <!-- Card 3: Bảo Mật & Riêng Tư -->
+            <div class="plan">
+              <span class="badge"><span class="bl">An Toàn Tuyệt Đối</span><span class="bs">An Toàn</span></span>
+              <div class="ptop">
+                <img class="pico" src="images/flat_yellow.5e46e.webp" alt="" width="46" height="46">
+                <div>
+                  <div class="pname">Bảo Mật &amp; Riêng Tư</div>
+                  <div class="pdesc">Chuẩn mã hoá Apple iOS</div>
+                </div>
+              </div>
+              <div class="price"><span class="is-free">Bảo Mật</span></div>
+              <div class="was"><s>Riêng tư 100%</s><span class="save">Không iCloud</span><span class="unit">Bảo vệ dữ liệu</span></div>
+              <ul>
+                <li>Không đụng tới tài khoản iCloud cá nhân</li>
+                <li>Không yêu cầu mật khẩu Apple ID hay OTP</li>
+                <li>Không cần cài ứng dụng thứ 3 độc hại chạy ngầm</li>
+                <li>Không can thiệp sâu hệ điều hành (No Jailbreak)</li>
+                <li>Mã hóa bảo vệ lưu lượng DNS theo chuẩn Apple</li>
+                <li>Bật / Tắt nhanh chóng trong Cài đặt iPhone</li>
+                <li>Gỡ bỏ hồ sơ dễ dàng chỉ với 1 thao tác</li>
+              </ul>
+              <a href="#guide" class="btn btn-cream btn-block">📖 Xem Hướng Dẫn Cài Đặt</a>
+            </div>
+          </div>
+
+          <div class="plan-after">
+            <span>Đã cài đặt xong?</span>
+            <a href="/Xwuan_DNS.mobileconfig" class="plan-tool">Tải lại hồ sơ DNS</a>
+            <a class="plan-tool" href="#guide">Xem lại 4 bước cài iOS</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- 4-STEP IOS INSTALLATION GUIDE -->
+      <!-- ========================================== -->
+      <section id="guide" class="mx-auto w-full max-w-[960px] px-6 py-12">
+        <article class="lk-guide">
+          <p class="kicker">Dành riêng cho iPhone</p>
+          <h1>Hướng dẫn cài đặt DNS</h1>
+          <p class="lead">Làm lần lượt 4 bước dưới đây trên chính chiếc iPhone dùng Locket.</p>
+          <ul class="lk-facts" aria-label="Tóm tắt">
+            <li>4 bước</li>
+            <li>Chỉ dùng Safari</li>
+            <li>Không cần jailbreak</li>
+          </ul>
+
+          <aside class="lk-callout">
+            <b>Trước khi bắt đầu</b>
+            <p>Mở đường link trang web này trên iPhone bằng trình duyệt <b>Safari</b>. Không dùng trình duyệt in-app của Facebook, Zalo, Messenger.</p>
+          </aside>
+
+          <ol class="lk-steps">
+            <li class="lk-step">
+              <b class="n">1</b>
+              <div>
+                <h2>Tải về bằng Safari</h2>
+                <p>Bấm nút <b>“📲 Cài Đặt Xwuan_DNS Ngay”</b> ở trên. iPhone sẽ hiển thị thông báo hỏi <i>“Trang web này đang cố gắng tải về một hồ sơ cấu hình”</i> — chọn <b>Cho phép</b>, sau đó bấm <b>Đóng</b>.</p>
+                <p class="lk-tip">Bắt buộc dùng Safari. Chrome, Zalo, Messenger… sẽ không kích hoạt được bộ tải hồ sơ của iOS.</p>
+              </div>
+            </li>
+
+            <li class="lk-step">
+              <b class="n">2</b>
+              <div>
+                <h2>Đã tải về hồ sơ</h2>
+                <p class="lk-path" aria-label="Cài đặt > Đã tải về hồ sơ > Cài đặt">
+                  <span><kbd>Cài đặt</kbd></span>
+                  <span><i aria-hidden="true">›</i><kbd>Đã tải về hồ sơ</kbd></span>
+                  <span><i aria-hidden="true">›</i><kbd>Cài đặt</kbd></span>
+                </p>
+                <p>Mở ứng dụng <b>Cài đặt</b> trên iPhone, bạn sẽ thấy dòng <b>“Đã tải về hồ sơ”</b> ngay phía dưới tên tài khoản Apple ID. Bấm vào đó, chọn <b>Cài đặt</b> ở góc trên bên phải, nhập mật mã mở khóa máy và bấm <b>Cài đặt</b> thêm lần nữa để xác nhận.</p>
+                <p class="lk-tip">Chỉ có một hồ sơ duy nhất mang tên <b>Xwuan_DNS (UpLocket)</b>, cài đặt trong 5 giây.</p>
+              </div>
+            </li>
+
+            <li class="lk-step">
+              <b class="n">3</b>
+              <div>
+                <h2>Bật tin cậy chứng nhận</h2>
+                <p class="lk-path" aria-label="Cài đặt > Cài đặt chung > Giới thiệu > Cài đặt tin cậy chứng nhận">
+                  <span><kbd>Cài đặt</kbd></span>
+                  <span><i aria-hidden="true">›</i><kbd>Cài đặt chung</kbd></span>
+                  <span><i aria-hidden="true">›</i><kbd>Giới thiệu</kbd></span>
+                  <span><i aria-hidden="true">›</i><kbd>Cài đặt tin cậy chứng nhận</kbd></span>
+                </p>
+                <p>Kéo xuống mục cuối cùng tại trang Giới thiệu, mở <b>Cài đặt tin cậy chứng nhận</b>. Tìm chứng chỉ <b>UpLocket Custom Root CA</b> và gạt <b>BẬT</b> công tắc xanh cho chứng chỉ này.</p>
+              </div>
+            </li>
+
+            <li class="lk-step">
+              <b class="n">4</b>
+              <div>
+                <h2>Mở Locket & trải nghiệm</h2>
+                <p>Khởi động lại ứng dụng Locket. Bạn đã có đầy đủ tính năng Gold: <b>quay video 30 giây</b> dài nhất, áp dụng toàn bộ <b>Bộ lọc AI</b> nghệ thuật, photobooth và đăng ảnh sắc nét.</p>
+                <p class="lk-tip">Nếu app Locket đang chạy ngầm, hãy vuốt tắt hẳn từ App Switcher rồi mở lại để nhận cấu hình mới.</p>
+              </div>
+            </li>
+          </ol>
+        </article>
+      </section>
+
+      <!-- ========================================== -->
+      <!-- FAQ SECTION -->
+      <!-- ========================================== -->
+      <section id="faq" class="mx-auto w-full max-w-[960px] px-6 pb-20 pt-4">
+        <section class="lk-faq" aria-labelledby="lk-faq-title">
+          <h2 id="lk-faq-title">Câu hỏi thường gặp (FAQ)</h2>
+
+          <details open>
+            <summary>Xwuan_DNS có thu phí hay bán gói không?</summary>
+            <p><b>Hoàn toàn không!</b> Xwuan_DNS là dự án phi thương mại miễn phí 100% dành cho cộng đồng. Bạn không cần trả bất kỳ khoản phí nào (không có gói 20k hay 30k) và không cần đăng ký tài khoản hay nạp tiền.</p>
+          </details>
+
+          <details open>
+            <summary>Bộ lọc AI và PhotoBooth có dùng được không?</summary>
+            <p>Có! Xwuan_DNS định tuyến thông minh qua hệ thống DoH chuẩn của UpLocket Network, kích hoạt trọn vẹn mọi tính năng của Locket Gold bao gồm AI Filters, PhotoBooth tạo khung nghệ thuật và chế độ camera cao cấp.</p>
+          </details>
+
+          <details open>
+            <summary>Quay video 30 giây có hỗ trợ mọi tài khoản không?</summary>
+            <p>Có! Hồ sơ DoH mở khóa giới hạn video gốc của Locket, cho phép bạn giữ nút chụp để <b>Quay video 30 giây</b> dài nhất mà không bị cắt ở giây thứ 3 hay thứ 10 như bản thường.</p>
+          </details>
+
+          <details open>
+            <summary>Tại sao tài khoản của tôi không hiện huy hiệu Gold?</summary>
+            <p>
+              Hồ sơ DNS hoạt động theo cơ chế Client-side Interception — mở khóa 100% tất cả tính năng thực tế trên máy bạn (quay video 30s, AI filter, photobooth, ảnh riêng tư). 
+              Riêng biểu tượng <b>huy hiệu Gold</b> hiển thị trên trang cá nhân cho người ngoài xem là do server Locket hiển thị theo danh sách ID mua Gold gốc (như xwuan1). Mọi tính năng Gold bạn dùng trên điện thoại đều hoạt động trọn vẹn 100%.
+            </p>
+          </details>
+
+          <details>
+            <summary>Không thấy dòng “Đã tải về hồ sơ” trong Cài đặt iPhone?</summary>
+            <p>
+              Hồ sơ tải về sẽ chờ trong bộ nhớ tạm khoảng 8 phút. Bạn hãy mở link tải bằng trình duyệt <b>Safari</b> rồi vào lại Cài đặt. Nếu vẫn chưa thấy, hãy vào mục <b>Cài đặt chung › VPN & Quản lý thiết bị</b> để tìm hồ sơ Xwuan_DNS.
+            </p>
+          </details>
+        </section>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="border-t border-[rgba(0,0,0,0.06)] py-10 text-center text-sm font-semibold text-[rgb(var(--fg)/0.45)]">
+        <div class="mx-auto max-w-[1200px] px-6 flex flex-col items-center gap-2">
+          <div class="flex items-center gap-2 font-bold text-[rgb(var(--fg)/0.7)]">
+            <svg viewBox="0 0 32 32" fill="none" class="h-5 w-5">
+              <rect width="32" height="32" rx="8" fill="#FFB000"></rect>
+              <path d="M16 24.3438C16.1817 24.3438 16.4414 24.2227 16.6318 24.1103C21.5042 20.9975 24.5938 17.3747 24.5938 13.6912C24.5938 10.6304 22.4907 8.46875 19.7733 8.46875C18.0857 8.46875 16.7875 9.40257 16 10.8292C15.2298 9.41122 13.9143 8.46875 12.2267 8.46875C9.50925 8.46875 7.40625 10.6304 7.40625 13.6912C7.40625 17.3747 10.4958 20.9975 15.3769 24.1103C15.5586 24.2227 15.8183 24.3438 16 24.3438Z" fill="#1A1200"></path>
+            </svg>
+            <span>Xwuan_DNS • UpLocket Network</span>
+          </div>
+          <p>© 2026 Xwuan_DNS. Dịch vụ độc lập hỗ trợ cấu hình mạng iOS. Không liên kết với Locket Labs, Inc.</p>
+        </div>
+      </footer>
+
+      <!-- ========================================== -->
+      <!-- FIXED STICKY MOBILE BOTTOM BAR -->
+      <!-- ========================================== -->
+      <aside class="mobile-bottom-bar" aria-label="Cài đặt nhanh trên điện thoại">
+        <div class="flex flex-1 flex-col">
+          <span class="text-xs font-black text-[#1A1200] flex items-center gap-1">
+            <span>Xwuan_DNS</span>
+            <span class="rounded bg-[#FFB000] px-1.5 py-0.2 text-[10px] text-[#1A1200] font-bold">GOLD</span>
+          </span>
+          <span class="text-[11px] font-semibold text-[#7d705c]">Ký số Apple • Video 30s • AI Filter</span>
+        </div>
+        <a href="/Xwuan_DNS.mobileconfig" class="btn btn-primary whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-bold shadow-md">
+          📲 Cài Đặt Xwuan_DNS Ngay
+        </a>
+      </aside>
+
+    </div>
+  </div>
+</body>
+</html>
